@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المتاجر الإلكترونية</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    font-family: Tahoma, Arial;
+    background: #eef3f8;
+    color: #263445;
+    margin: 0;
+    line-height: 1.9;
+}
+header, footer {
+    background: linear-gradient(135deg, #12345a, #1976b9);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+header { border-bottom: 5px solid #f4bd50; }
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+h2 {
+    color: #1769aa;
+    border-bottom: 2px solid #f4bd50;
+}
+h3 { color: #c17b13; }
+p { font-size: 17px; }
+img {
+    display: block;
+    width: 300px;
+    height: 300px;
+    max-width: 100%;
+    object-fit: cover;
+    margin: 20px auto;
+    border: 4px solid #1976b9;
+    border-radius: 12px;
+}
+img:hover { transform: scale(1.04); }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+th, td { padding: 12px; border: 1px solid #d5e0ed; }
+th { background: #1769aa; color: white; }
+tr:nth-child(even) { background: #eaf2fa; }
+tr:hover { background: #fff0c9; }
+a {
+    color: #1769aa;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover { color: #d18b1c; }
+li { margin: 12px 0; }
+.controls { text-align: center; margin: 20px; }
+button {
+    background: #1769aa;
+    color: white;
+    border: 0;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+button:hover { background: #f4bd50; color: #12345a; }
+@media (max-width: 600px) {
+    main { width: 94%; }
+    section { padding: 15px; }
+    header h1 { font-size: 20px; }
+    table { font-size: 12px; }
+    th, td { padding: 7px 3px; }
+}
+</style>
+</head>
+<body>
+<header>
+    <h1>
+        كيفية عرض المتاجر الإلكترونية للمنتجات واستقبال الطلبات
+        <br>اسم الطالب: حسن عيد عبد المتعال السيد عيد
+        <br>الرقم الجامعي: 2502631
+    </h1>
+</header>
+<div class="controls">
+    <button onclick="welcome()">رسالة ترحيب</button>
+</div>
+<main>
+<section>
+    <h2>أولاً: المقدمة</h2>
+    <p>
+        أصبحت التجارة الإلكترونية من أهم وسائل البيع والشراء
+        في العصر الحديث، حيث يستطيع العملاء شراء المنتجات
+        من خلال الإنترنت دون الحاجة إلى الذهاب إلى المتاجر.
+        وتوفر المتاجر الإلكترونية طرقاً سهلة لعرض المنتجات
+        واستقبال الطلبات وتوصيلها إلى العملاء.
+    </p>
+</section>
+<section>
+    <h2>ثانياً: عرض الموضوع</h2>
+    <h3>1- كيفية عرض المنتجات</h3>
+    <p>
+        تقوم المتاجر الإلكترونية بعرض المنتجات بطريقة منظمة
+        من خلال إضافة صور واضحة لكل منتج، وكتابة اسمه
+        ووصفه وسعره، مع توضيح الخصائص والمميزات.
+        ويساعد ذلك العملاء على اختيار المنتجات المناسبة لهم.
+    </p>
+    <img src="./WhatsApp Image 2026-11-03 at 9.06.22 AM.jpeg" alt="التجارة الإلكترونية">
+    <h3>2- طرق استقبال الطلبات</h3>
+    <p>
+        عندما يختار العميل المنتج المناسب، يقوم بإضافته
+        إلى سلة التسوق، ثم ينتقل إلى صفحة إتمام الطلب،
+        ويقوم بإدخال بياناته وعنوان التوصيل واختيار
+        طريقة الدفع المناسبة.
+    </p>
+    <h3>3- طرق الدفع الإلكتروني</h3>
+    <p>
+        توفر المتاجر الإلكترونية وسائل دفع مختلفة،
+        مثل البطاقات البنكية والمحافظ الإلكترونية،
+        كما توفر بعض المتاجر إمكانية الدفع عند الاستلام.
+    </p>
+    <h3>4- توصيل المنتجات</h3>
+    <p>
+        بعد تأكيد الطلب، يتم تجهيز المنتج وتغليفه
+     ثم إرساله إلى العميل عن طريق شركات الشحن،
+        ويمكن للعميل متابعة حالة الطلب حتى وصوله.</p>
+</section>
+<section>
+    <h2>ثالثاً: جدول مقارنة</h2>
+    <table>
+        <tr>
+            <th>العنصر</th>
+            <th>التسوق التقليدي</th>
+            <th>التسوق الإلكتروني</th>
+        </tr>
+        <tr>
+            <td>طريقة الشراء</td>
+            <td>زيارة المتجر</td>
+            <td>عن طريق الإنترنت</td>
+        </tr>
+        <tr>
+            <td>عرض المنتجات</td>
+            <td>عرض مباشر</td>
+            <td>صور ووصف المنتجات</td>
+        </tr>
+        <tr>
+            <td>الدفع</td>
+            <td>نقداً أو إلكترونياً</td>
+            <td>طرق دفع متعددة</td>
+        </tr>
+        <tr>
+            <td>التوصيل</td>
+            <td>يستلم العميل بنفسه غالباً</td>
+            <td>شركات الشحن</td>
+        </tr>
+    </table>
+</section>
+</main>
+<footer>
+    <h3>تحت إشراف الدكتورة / مها زغلول</h3>
+</footer>
+<script>
+function welcome() {
+    alert("انا حسن عيد ارحب بكم")
+}
+</script>
+</body>
+</html>
